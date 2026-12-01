@@ -1,11 +1,12 @@
-import java.util.Scanner;
 
 public class Examen {
     public static void main(String[] args) {
         
-        int[][] mundo = new int[15][30];
-        String[] mosaicos = { " . ", "[#]", "~~~", "^Y^" };
-        String[] materiales = { "suelo", "pared", "agua", "árbol" };
+        
+        final string[] PREDETERMINADO = { " . "};
+        final String[] MOSAICOS = { " . ", "[#]", "~~~", "^Y^" };
+        final String[] MATERIALES = { "suelo", "pared", "agua", "árbol" };
+        final String PERSONAJE = "<0>"; 
 
         int filas = 15;
         int columnas = 30;
